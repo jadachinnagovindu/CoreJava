@@ -28,8 +28,7 @@ public class Garbage01 {
 		System.out.println(b);
 		System.gc();
 		new Garbage01();
-		System.out.println();
-		System.out.println();
+		
 		
 		
 		
